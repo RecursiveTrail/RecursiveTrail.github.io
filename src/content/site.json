@@ -10,7 +10,7 @@
     "description": "Two engineers building projects, running experiments, and writing down what we learn.",
     "ogImage": "/og.png"
   },
-  "hiddenSections": ["services", "stack", "why", "process", "contact"],
+  "hiddenSections": ["services", "stack", "why", "process"],
   "nav": [
     { "label": "Projects", "href": "#projects" },
     { "label": "Explore", "href": "#services" },
@@ -82,14 +82,18 @@
     "items": [
       {
         "name": "Personal Context OS",
-        "tagline": "Early experiment",
-        "description": "Capture preferences, routines, and goals, then export them as a portable Markdown pack your AI agents can query over MCP. Local-only for now: speak or type notes in the browser, download a zip, and serve the pack to Cursor or another agent.",
+        "tagline": "Chit + capture + MCP",
+        "description": "Capture preferences, routines, and goals as a portable Markdown pack agents can query and update. Browser capture syncs with Chit, a local Tauri desk that serves the pack on localhost; agents connect over MCP with immediate upsert/delete. Export a plugin zip for Cursor, Claude Code, or Codex.",
         "initials": "PC",
-        "tags": ["MCP", "Markdown", "React", "Node.js", "TypeScript"],
+        "tags": ["MCP", "Markdown", "Tauri", "React", "Node.js", "TypeScript"],
         "link": {
-          "label": "View the repo",
-          "href": "https://github.com/AbhishekCode/personal-ai-context",
-          "note": "Very early — capture personal context and make it available to AI tools via MCP."
+          "label": "Try the capture app",
+          "href": "https://recursivetrail.com/personal-ai-context/",
+          "note": "Browser capture plus Chit desktop — a local pack for personal AI agents.",
+          "secondary": {
+            "label": "View the repo",
+            "href": "https://github.com/RecursiveTrail/personal-ai-context"
+          }
         }
       },
       {
@@ -111,14 +115,18 @@
       {
         "name": "FitBuddy",
         "tagline": "Fitness companion app",
-        "description": "A full-featured, local-first Flutter fitness companion with on-device pose tracking, rep counting, workout and diet plans, progress photos, and optional Gemini form analysis. Includes a React PWA companion and Supabase-backed plan library.",
+        "description": "Local-first Flutter fitness companion with on-device pose tracking, guest mode for try-before-sign-in, workout and diet plans, manual meal logging, progress photos, Health Connect metrics, and Gemini form/meal analysis via Supabase. Includes a dual-persona React PWA (consumer + creator) and a Flutter web build.",
         "image": "/projects/fitbuddy.png",
         "imageAlt": "FitBuddy app icon",
         "tags": ["Flutter", "ML Kit", "MediaPipe", "Isar", "Gemini", "Supabase", "React"],
         "link": {
           "label": "Join the testing group",
           "href": "https://groups.google.com/g/fitbuddy-app-testing",
-          "note": "Join to get early builds and help test the app."
+          "note": "Join to get early builds and help test the app.",
+          "secondary": {
+            "label": "View the repo",
+            "href": "https://github.com/AbhishekCode/FitBuddy"
+          }
         }
       }
     ]
