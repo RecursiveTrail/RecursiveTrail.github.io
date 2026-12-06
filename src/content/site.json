@@ -84,13 +84,13 @@
       {
         "name": "Paiku",
         "tagline": "Local AI workbench",
-        "description": "A desktop app for your personal context pack — Markdown shelves, skills, a terminal, and MCP so agents can read and write that context on your machine. Not a chat app: notes stay on disk (~/Paiku). macOS, Linux, and Windows builds; optional browser capture still syncs over localhost.",
+        "description": "A desktop app for your personal context pack — Markdown shelves, skills, a terminal, and MCP so agents can read and write that context on your machine. Notes stay on disk (~/Paiku), and Paiku 0.2.6 draws the macOS terminal grid in a native view.",
         "initials": "PK",
-        "tags": ["MCP", "Markdown", "Tauri", "React", "TypeScript"],
+        "tags": ["MCP", "Markdown", "Tauri", "React", "TypeScript", "Rust"],
         "link": {
-          "label": "Install from Releases",
-          "href": "https://github.com/RecursiveTrail/personal-ai-context/releases",
-          "note": "Grab the latest Paiku build for your OS — fastest way to install.",
+          "label": "Try it live",
+          "href": "https://recursivetrail.com/personal-ai-context/",
+          "note": "Paiku 0.2.6 draws the macOS terminal in a native view, with clipboard access in Preferences.",
           "secondary": {
             "label": "View the repo",
             "href": "https://github.com/RecursiveTrail/personal-ai-context"
