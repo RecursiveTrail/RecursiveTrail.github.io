@@ -81,18 +81,34 @@
     "subtitle": "The work comes first. Here's what's on the trail right now — including the decisions, the lessons, and the early stuff.",
     "items": [
       {
-        "name": "Personal Context OS",
-        "tagline": "Chit + capture + MCP",
-        "description": "Capture preferences, routines, and goals as a portable Markdown pack agents can query and update. Browser capture syncs with Chit, a local Tauri desk that serves the pack on localhost; agents connect over MCP with immediate upsert/delete. Export a plugin zip for Cursor, Claude Code, or Codex.",
-        "initials": "PC",
-        "tags": ["MCP", "Markdown", "Tauri", "React", "Node.js", "TypeScript"],
+        "name": "Paiku",
+        "tagline": "Local AI workbench",
+        "description": "A desktop app for your personal context pack — Markdown shelves, skills, a terminal, and MCP so agents can read and write that context on your machine. Not a chat app: notes stay on disk (~/Paiku). macOS, Linux, and Windows builds; optional browser capture still syncs over localhost.",
+        "initials": "PK",
+        "tags": ["MCP", "Markdown", "Tauri", "React", "TypeScript"],
         "link": {
-          "label": "Try the capture app",
-          "href": "https://recursivetrail.com/personal-ai-context/",
-          "note": "Browser capture plus Chit desktop — a local pack for personal AI agents.",
+          "label": "Install from Releases",
+          "href": "https://github.com/RecursiveTrail/personal-ai-context/releases",
+          "note": "Grab the latest Paiku build for your OS — fastest way to install.",
           "secondary": {
             "label": "View the repo",
             "href": "https://github.com/RecursiveTrail/personal-ai-context"
+          }
+        }
+      },
+      {
+        "name": "The Middle-Class Treadmill",
+        "tagline": "Indian Tax Edition",
+        "description": "A satirical idle/RNG browser game: a salaried Indian employee tries to hit a FIRE corpus while life events, EMIs, SIP caps, and budget-season bosses eat the plan. You're judged on after-tax, inflation-adjusted rupees.",
+        "initials": "MT",
+        "tags": ["React", "TypeScript", "Vite", "Zustand", "Tailwind"],
+        "link": {
+          "label": "Play it live",
+          "href": "https://recursivetrail.com/money-treadmill/",
+          "note": "Set the plan. Survive the months. See what your corpus is really worth.",
+          "secondary": {
+            "label": "View the repo",
+            "href": "https://github.com/RecursiveTrail/money-treadmill"
           }
         }
       },
