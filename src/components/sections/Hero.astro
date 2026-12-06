@@ -21,6 +21,8 @@ import { site } from '../../content';
         <a
           href={site.hero.cta.href}
           class="rounded-md bg-accent px-5 py-3 text-sm font-semibold text-ink transition hover:bg-accent/90"
+          data-analytics-event="hero_cta"
+          data-analytics-label={site.hero.cta.label}
         >
           {site.hero.cta.label}
         </a>

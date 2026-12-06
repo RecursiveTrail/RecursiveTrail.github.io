@@ -8,7 +8,8 @@
   "seo": {
     "title": "Recursive Trail — Learn. Build. Experiment. Repeat.",
     "description": "Two engineers building projects, running experiments, and writing down what we learn.",
-    "ogImage": "/og.png"
+    "ogImage": "/og.png",
+    "gaMeasurementId": "G-70KQ857ZNR"
   },
   "hiddenSections": ["services", "stack", "why", "process"],
   "nav": [

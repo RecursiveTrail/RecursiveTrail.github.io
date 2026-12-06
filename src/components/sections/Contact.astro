@@ -229,6 +229,10 @@ const fields = form.fields;
       awaitingResponse = true;
       submitBtn.disabled = true;
       submitBtn.textContent = submitBtn.dataset.busyLabel || 'Sending…';
+      const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+      if (typeof gtag === 'function') {
+        gtag('event', 'contact_submit');
+      }
     });
 
     iframe.addEventListener('load', () => {

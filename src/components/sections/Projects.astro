@@ -54,6 +54,9 @@ const { projects } = site;
                   target="_blank"
                   rel="noopener noreferrer"
                   class="inline-flex items-center gap-1.5 rounded-md bg-accent px-4 py-2.5 text-sm font-semibold text-ink transition hover:bg-accent/90"
+                  data-analytics-event="project_cta"
+                  data-analytics-label={project.link.label}
+                  data-analytics-project={project.name}
                 >
                   {project.link.label}
                   <span aria-hidden="true">→</span>
@@ -64,6 +67,9 @@ const { projects } = site;
                     target="_blank"
                     rel="noopener noreferrer"
                     class="ml-3 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition hover:text-accent/80"
+                    data-analytics-event="project_secondary"
+                    data-analytics-label={project.link.secondary.label}
+                    data-analytics-project={project.name}
                   >
                     {project.link.secondary.label}
                     <span aria-hidden="true">→</span>

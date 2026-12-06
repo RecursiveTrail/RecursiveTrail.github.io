@@ -9,6 +9,7 @@ interface Props {
 
 const { title = site.seo.title, description = site.seo.description } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const gaId = site.seo.gaMeasurementId;
 ---
 
 <!doctype html>
@@ -35,6 +36,20 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Sora:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    {
+      gaId && (
+        <>
+          <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`}></script>
+          <script is:inline set:html={`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', ${JSON.stringify(gaId)});
+          `} />
+        </>
+      )
+    }
   </head>
   <body class="min-h-screen">
     <a
@@ -44,5 +59,31 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       Skip to content
     </a>
     <slot />
+    {
+      gaId && (
+        <script is:inline>
+          document.addEventListener(
+            'click',
+            (event) => {
+              const target = event.target;
+              if (!(target instanceof Element)) return;
+              const el = target.closest('[data-analytics-event]');
+              if (!el || typeof window.gtag !== 'function') return;
+              const name = el.getAttribute('data-analytics-event');
+              if (!name) return;
+              const params = {};
+              const label = el.getAttribute('data-analytics-label');
+              const project = el.getAttribute('data-analytics-project');
+              const href = el.getAttribute('href');
+              if (label) params.link_text = label;
+              if (href) params.link_url = href;
+              if (project) params.project_name = project;
+              window.gtag('event', name, params);
+            },
+            true,
+          );
+        </script>
+      )
+    }
   </body>
 </html>
