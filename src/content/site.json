@@ -88,9 +88,8 @@
         "initials": "PK",
         "tags": ["Rust", "MCP", "Markdown", "React", "TypeScript"],
         "link": {
-          "label": "Try it live",
+          "label": "Try It",
           "href": "https://recursivetrail.github.io/paiku-app/",
-          "note": "The public page explains Paiku and gives the command to install the latest macOS build.",
           "secondary": {
             "label": "View the repo",
             "href": "https://github.com/RecursiveTrail/paiku-app"
